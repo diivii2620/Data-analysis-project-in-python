@@ -21,11 +21,6 @@ PgAdmin4
 Credits
 Throughout the development of this project, I have sought inspiration from a pivotal video source: https://youtu.be/VFIuIjswMKM
 
-License
-You can use this dataset to build your own project and practice your SQL skills.
-
-
-
 Questions Answered
 The following are a few of the questions that are answered in the project (check out analysis.sql file for the rest):
 
