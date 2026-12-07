@@ -24,8 +24,7 @@ Throughout the development of this project, I have sought inspiration from a piv
 License
 You can use this dataset to build your own project and practice your SQL skills.
 
-Badges
-postgresql YouTube
+
 
 Questions Answered
 The following are a few of the questions that are answered in the project (check out analysis.sql file for the rest):
